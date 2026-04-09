@@ -11,19 +11,6 @@ by Belal Eladawy
 📌 Project Overview
 NetBridge is a full enterprise network simulation built in Cisco Packet Tracer, connecting two geographically separated sites using BGP (eBGP) across a WAN serial link, with OSPF running internally at each site. All end devices receive IP addresses automatically via DHCP, and centralized servers (Web + DNS) are hosted at the core.
 
-🗺️ Network Topology
-┌─────────────────────────────┐        eBGP (Serial)        ┌─────────────────────────────┐
-│         AS 100 — Site A     │ ══════════════════════════  │         AS 200 — Site B     │
-│                             │    10.0.0.0/30              │                             │
-│  Router4 ── Router8 ──────────────────────────────── Router9 ── Router6                 │
-│  Router5 ──/   (BGP GW)     │                             │   (BGP GW) \── Router7      │
-│                             │                             │                             │
-│  PCs: 192.168.1.x           │                             │  Laptops: 192.168.3.x       │
-│       192.168.2.x           │                             │           192.168.4.x       │
-└─────────────────────────────┘                             └─────────────────────────────┘
-                                                                     │
-                                                            Web Server: 192.168.100.2
-                                                            DNS Server: 192.168.100.3
 🔧 Technologies Used
 Technology	Role
 Cisco 2911 Router	Core routing at all sites
